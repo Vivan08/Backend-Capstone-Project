@@ -40,11 +40,6 @@ export default function Login() {
         <div className="text-right"><Link to="/forgot-password" className="text-sm text-brand-700 hover:underline">Forgot password?</Link></div>
         <button className="btn-primary w-full py-2.5" disabled={busy}>{busy ? 'Logging in...' : 'Log in'}</button>
       </form>
-      <div className="mt-6 rounded-lg bg-slate-50 p-3 text-xs text-slate-600">
-        <p className="font-semibold text-slate-700">Demo accounts</p>
-        <p>Admin: admin@tunacore.test / Admin@123</p>
-        <p>Customer: customer@tunacore.test / Customer@123</p>
-      </div>
     </AuthShell>
   );
 }
